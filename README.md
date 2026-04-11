@@ -8,4 +8,7 @@ I have large hands. Using a mouse for hours a day leaves my fingers strained, tr
 <img width="1972" height="856" alt="image" src="https://github.com/user-attachments/assets/0964f308-9d88-4a94-be56-18c8b48ca3d4" />
 
 BOM:
-This was only a CAD project, thus no purchases were needed.
+
+| Item | Cost Breakdown | Total Cost  |
+| -------- | -------- | -------- |
+| Bambu Lab Wireless Mouse Kit Collection  | $13 (item) + $1.65 (tax) + $6.99 (shipping)  | $21.64   |
